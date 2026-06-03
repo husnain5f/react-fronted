@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
-const API_BASE = "http://localhost/lostfound";
+const API_BASE = "https://lostfounduaf.great-site.net/lostfound/";
 
 const NoPhoto = ({ size }) => (
   <div style={{
